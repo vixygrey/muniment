@@ -1,0 +1,34 @@
+---
+status: accepted
+date: 2026-12-18
+area: process
+scope: estate
+---
+
+# Issue forms and pull request template
+
+In the context of every change starting with an issue, facing rooms that each named their issue types differently and had no pull request template, we chose three shared issue forms and one pull request template over each room's own set, so a contributor who knows one room knows them all, accepting that a room's own fields live only in that room.
+
+## Decision
+
+- Every repository has three issue forms in `.github/ISSUE_TEMPLATE/`: Grievance (bug report, label `bug`), Petition (feature request, label `enhancement`), and Writ (planned work, no label).
+- Each name carries its plain meaning in parentheses, and each title starts with it: `grievance: `, `petition: `, `writ: `.
+- Labels are GitHub's defaults.
+- Blank issues are off, and `config.yml` links to private vulnerability reporting.
+- `.github/pull_request_template.md` has one heading for each part of the pull request body AGENTS.md asks for.
+- A room adds its own fields in its own repository.
+
+## Options considered
+
+- **Themed names with plain meanings (chosen):** where the theme is meant to live.
+- **Plain names, such as Bug report:** allowed, but plainer than the estate's voice.
+- **Blank issues for planned work:** nothing prompts for the problem and acceptance criteria.
+
+## Consequences
+
+- The security link works only where private vulnerability reporting is on.
+- Forms are YAML that GitHub validates; a broken form shows only in its template chooser.
+
+## History
+
+- 2026-12-13: first recorded (Quickening [ADR-0004](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0004-issue-and-pull-request-templates.md), [quickening#14](https://github.com/vixygrey/quickening/issues/14)).
