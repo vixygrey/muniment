@@ -7,7 +7,7 @@ scope: estate
 
 # Version control
 
-In the context of every estate repository, facing two version control tools documented side by side, we chose git alone over jj colocated with git, to have one way to do each step, accepting that the secret scan depends on hooks installed in each clone.
+Every repository uses git alone, rather than jj colocated with git. Each step has one way to do it, and one set of commands to document. The cost is that the secret scan depends on hooks installed in each clone.
 
 ## Decision
 
@@ -33,3 +33,4 @@ In the context of every estate repository, facing two version control tools docu
 
 - 2026-12-13: jj by default, colocated with git (Quickening [ADR-0008](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0008-jj-by-default.md), [quickening#25](https://github.com/vixygrey/quickening/issues/25)).
 - 2026-12-16: git alone (Quickening [ADR-0021](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0021-git-alone.md), [quickening#80](https://github.com/vixygrey/quickening/issues/80)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/version-control.md).
