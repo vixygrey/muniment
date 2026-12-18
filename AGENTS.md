@@ -9,6 +9,7 @@ Muniment keeps the rules every repository on the estate shares: the estate-wide 
 
 **Current status: pre-implementation.**
 The accepted decisions are in [docs/decisions/](docs/decisions/).
+Records with `scope: estate` bind every repository on the estate: a change to one changes the estate's rules, and Quickening's templates and each existing repository follow through their own issues.
 Update this section as soon as that stops being true.
 
 ## Read before you change anything
@@ -17,6 +18,7 @@ Update this section as soon as that stops being true.
 | :--- | :--- |
 | Anything | The index in [docs/decisions/](docs/decisions/) |
 | A design choice | The relevant record in [docs/decisions/](docs/decisions/) |
+| How decisions or requirements are recorded | [decision-records.md](docs/decisions/decision-records.md) and [requirement-areas.md](docs/decisions/requirement-areas.md) |
 | Any user-facing text, command output, or wording a model reads | The [Theme rules](#theme-rules) below and [.assets/BRAND.md](.assets/BRAND.md) |
 
 Add a row whenever a decision record governs a specific area of the code.
@@ -25,7 +27,8 @@ Add a row whenever a decision record governs a specific area of the code.
 
 Documents are layered; derived documents must never contradict their sources.
 
-1. `docs/decisions/NNNN-*.md`: design decisions. **Never edit an accepted decision's substance.** Write a new record that supersedes it, and mark the old one `Superseded by ADR-NNNN`.
+1. `docs/decisions/<topic>.md`: design decisions, recorded only above the threshold in [decision-records.md](docs/decisions/decision-records.md).
+   **A changed decision is rewritten in place**, after the maintainer approves its one-sentence decision in the issue, with a dated History line that links the last commit holding the old text.
 2. Everything else: the other documents and the code.
 
 Behavior changes start in the documents. Code follows.
@@ -56,7 +59,7 @@ The correct solution is the only acceptable solution, however much work it takes
 - **Never silence a signal.** Do not disable, skip, or weaken tests, lints, CI checks, or compiler warnings to get a change through. A suppressed lint needs a comment explaining why the lint is wrong in that exact place.
 - **Never swallow errors.** No ignored results, empty catch-alls, or fallbacks that hide a failure.
 - **No special cases to pass a test.** Tests verify behavior; code never detects or bends around them.
-- **Fix the design when the design is wrong.** If the right solution conflicts with a decision record, stop, write a new record first, then implement.
+- **Fix the design when the design is wrong.** If the right solution conflicts with a decision record, stop, change the record first, then implement.
 - **If the right fix is bigger than the task, say so.** Stop, explain what the correct solution requires, and get agreement to widen the scope. Do not ship a smaller workaround in its place.
 - Effort, time, and the size of a diff are never reasons to choose a lesser solution. When in doubt, ask rather than compromise.
 
