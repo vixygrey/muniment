@@ -7,8 +7,8 @@
 
 Muniment keeps the rules every repository on the estate shares: the estate-wide decision records, and the theme rules and master brand guide.
 
-> **Status: pre-implementation.**
-> Nothing is built yet, so everything described here is intended behavior.
+> **Status: being set up.**
+> The estate-wide decision records are in [docs/decisions/](docs/decisions/); the master brand guide and theme rules move here through [#2](https://github.com/vixygrey/muniment/issues/2).
 
 ## Documents
 
