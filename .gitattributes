@@ -1,0 +1,17 @@
+# Store text files with LF line endings, whatever each person's git settings are.
+# git decides which files are text; it never changes binary files.
+* text=auto eol=lf
+
+# Label each change in `git diff` with the Markdown heading it falls under.
+*.md diff=markdown
+
+# Never text: no line-ending conversion and no text diffs.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
