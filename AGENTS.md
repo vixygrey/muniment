@@ -7,8 +7,8 @@ People should start with the [README](README.md), [CONTRIBUTING.md](CONTRIBUTING
 
 Muniment keeps the rules every repository on the estate shares: the estate-wide decision records, and the theme rules and master brand guide.
 
-**Current status: being set up.**
-The master brand guide and theme rules move here through [#2](https://github.com/vixygrey/muniment/issues/2).
+**Current status: in use.**
+The estate-wide decision records are in [docs/decisions/](docs/decisions/), and the estate's master brand guide and theme rules in [.assets/BRAND.md](.assets/BRAND.md).
 The accepted decisions are in [docs/decisions/](docs/decisions/).
 Records with `scope: estate` bind every repository on the estate: a change to one changes the estate's rules, and Quickening's templates and each existing repository follow through their own issues.
 Update this section as soon as that stops being true.
@@ -46,8 +46,8 @@ When you change a source document, update every derived document **in the same c
 ## Theme rules
 
 Muniment is a room in the estate, the shared theme across [vixygrey](https://github.com/vixygrey)'s repositories; each repository is a room in it.
-Where the theme may and may not appear is set once for every room, in the [Theme rules](https://github.com/vixygrey/vixygrey/blob/main/.assets/BRAND.md#theme-rules) of the estate's master guide.
-Follow them, and change them in the master guide, never with a copy here.
+Where the theme may and may not appear is set once for every room, in the [Theme rules](.assets/BRAND.md#theme-rules) of the estate's master guide, which Muniment keeps ([brand-guide.md](docs/decisions/brand-guide.md)).
+A change to them changes them for every room.
 If Muniment adopts stricter rules of its own, record them in a decision record and list them here.
 
 ## Do it right the first time

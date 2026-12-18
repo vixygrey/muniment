@@ -7,6 +7,7 @@ This index is kept by hand until Hedgewitch generates it ([vixygrey/hedgewitch#5
 
 | Topic | Decision | Scope | Status |
 | :--- | :--- | :--- | :--- |
+| [brand-guide](brand-guide.md) | The estate's master brand guide and theme rules live in Muniment, and rooms link to them | estate | Accepted |
 | [decision-records](decision-records.md) | Decisions are recorded in one rewritable file per topic, above a threshold | estate | Accepted |
 | [dependency-cooldown](dependency-cooldown.md) | Package versions younger than 7 days are refused, by Dependabot and by pnpm | estate | Accepted |
 | [gh-commands](gh-commands.md) | A short, named list of gh commands runs without asking; every other one needs approval | estate | Accepted |
@@ -25,6 +26,7 @@ Each link is the record's last text in Quickening.
 | Former record | Topic |
 | :--- | :--- |
 | Quickening [ADR-0001](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0001-record-decisions.md) | [decision-records](decision-records.md) |
+| Quickening [ADR-0003](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0003-theme-rules-in-master-guide.md) | [brand-guide](brand-guide.md) |
 | Quickening [ADR-0008](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0008-jj-by-default.md) | [version-control](version-control.md) |
 | Quickening [ADR-0008](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0008-jj-by-default.md) | [gh-commands](gh-commands.md) |
 | Quickening [ADR-0009](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0009-lf-line-endings.md) | [line-endings](line-endings.md) |
