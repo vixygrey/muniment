@@ -7,7 +7,7 @@ scope: estate
 
 # Dependency cooldown
 
-In the context of Dependabot waiting 7 days before proposing a version, facing versions set by hand that skip that wait, we chose to refuse package versions younger than 7 days everywhere, through pnpm's own setting, over a script comparing publish dates, so a release has a week to be found broken or malicious, accepting that a fix published within the week needs a deliberate exception.
+Every repository refuses a package version younger than 7 days, through Dependabot's cooldown and pnpm's own setting, rather than a script comparing publish dates. A release has a week to be found broken or malicious before it arrives. The cost is that a fix published within the week needs a deliberate exception.
 
 ## Decision
 
@@ -30,3 +30,4 @@ In the context of Dependabot waiting 7 days before proposing a version, facing v
 ## History
 
 - 2026-12-14: first recorded (Quickening [ADR-0019](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0019-minimum-release-age.md), [quickening#69](https://github.com/vixygrey/quickening/issues/69)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/dependency-cooldown.md).

@@ -7,7 +7,7 @@ scope: estate
 
 # Secret scanning
 
-In the context of mostly public repositories, facing a secret that is exposed once it reaches GitHub, we chose gitleaks through pre-commit, before each commit and each push, over GitHub's push protection alone, to refuse a secret before it leaves the machine, accepting that a clone without its hooks installed scans nothing.
+Every repository scans for secrets with gitleaks through pre-commit, before each commit and each push, rather than relying on GitHub's push protection alone. A secret is refused before it leaves the machine. The cost is that a clone without its hooks installed scans nothing.
 
 ## Decision
 
@@ -34,3 +34,4 @@ In the context of mostly public repositories, facing a secret that is exposed on
 - 2026-12-14: scans at commit with git and at push through `jj push` (Quickening [ADR-0013](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0013-secret-scanning.md), [quickening#56](https://github.com/vixygrey/quickening/issues/56)).
 - 2026-12-14: the push scan always runs (Quickening [ADR-0018](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0018-push-scan-always-runs.md), [quickening#67](https://github.com/vixygrey/quickening/issues/67)).
 - 2026-12-16: the push scan runs through git's installed hook (Quickening [ADR-0021](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0021-git-alone.md), [quickening#80](https://github.com/vixygrey/quickening/issues/80)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/secret-scanning.md).

@@ -7,7 +7,7 @@ scope: estate
 
 # gh commands
 
-In the context of agents working through `gh`, facing an approval for every command, reads included, we chose a short named list of commands that run without asking over approval for everything or only for changes, to stop asking for approvals that are always given, accepting that agents can create and comment on issues and open pull requests unasked.
+Agents run a short, named list of gh commands without asking, and every other gh command needs approval each time, rather than approval for everything or only for changes. Approvals that are always given stop being asked for. The cost is that agents can create and comment on issues and open pull requests unasked.
 
 ## Decision
 
@@ -31,3 +31,4 @@ In the context of agents working through `gh`, facing an approval for every comm
 
 - 2026-12-13: every `gh` command needs approval (Quickening [ADR-0008](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0008-jj-by-default.md), [quickening#25](https://github.com/vixygrey/quickening/issues/25)).
 - 2026-12-14: the named list (Quickening [ADR-0017](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0017-gh-commands-without-asking.md), [quickening#65](https://github.com/vixygrey/quickening/issues/65)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/gh-commands.md).

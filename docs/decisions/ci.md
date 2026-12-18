@@ -7,7 +7,7 @@ scope: estate
 
 # Continuous integration
 
-In the context of checks that ran only when someone remembered, facing update pull requests that nothing checked, we chose a CI workflow in every repository with checks, running exactly what its AGENTS.md lists, over checks run by hand, so every pull request is checked the same way, accepting that a workflow can only be tested on GitHub.
+Every repository with checks runs exactly the checks its AGENTS.md lists in a CI workflow, on every pull request and every push to main, rather than relying on someone to run them by hand. Every change, Dependabot's included, is checked the same way. The cost is that a workflow can only be tested on GitHub.
 
 ## Decision
 
@@ -30,3 +30,4 @@ In the context of checks that ran only when someone remembered, facing update pu
 ## History
 
 - 2026-12-13: first recorded, with Quickening's own check of its templates, which stays in Quickening (Quickening [ADR-0012](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0012-ci-workflows.md), [quickening#45](https://github.com/vixygrey/quickening/issues/45)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/ci.md).

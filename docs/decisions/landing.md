@@ -7,7 +7,7 @@ scope: estate
 
 # Landing pull requests
 
-In the context of pull requests whose commits are each signed by their author, facing a merge button whose rebase and squash options can't keep those signatures, we chose GitHub's merge commit over a landing workflow with a bypass key, so GitHub enforces every rule on `main` itself, accepting a history on `main` that isn't linear.
+Every repository lands pull requests as GitHub merge commits, so each commit keeps its author's signature and GitHub enforces every rule on main with no bypass. Squash and rebase merges re-sign or replace the commits. The cost is a history on main that isn't linear.
 
 ## Decision
 
@@ -33,3 +33,4 @@ In the context of pull requests whose commits are each signed by their author, f
 
 - 2026-12-14: pull requests land through Quickening's Land workflow (Quickening [ADR-0020](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0020-land-workflow.md), [quickening#71](https://github.com/vixygrey/quickening/issues/71)).
 - 2026-12-17: merge commits replace the Land workflow (Quickening [ADR-0022](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0022-merge-commits.md), [quickening#82](https://github.com/vixygrey/quickening/issues/82)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/landing.md).

@@ -7,7 +7,7 @@ scope: estate
 
 # Toolchains and pins
 
-In the context of builds that must reproduce and checks that fail on warnings, facing toolchains that drift when unpinned or pinned and forgotten, we chose exact pins that Dependabot keeps current over unpinned or hand-kept versions, so a new release never fails CI on a day nothing changed, accepting a weekly stream of update pull requests.
+Every repository pins its toolchains and packages exactly, and Dependabot keeps every pin current, rather than leaving them unpinned or updated by hand. A build reproduces, and a new release never fails CI on a day nothing changed. The cost is a weekly stream of update pull requests.
 
 ## Decision
 
@@ -31,3 +31,4 @@ In the context of builds that must reproduce and checks that fail on warnings, f
 
 - 2026-12-13: Rust pins and Dependabot (Quickening [ADR-0006](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0006-rust-toolchain-pin.md), [quickening#3](https://github.com/vixygrey/quickening/issues/3)).
 - 2026-12-13: the Node toolchain (Quickening [ADR-0010](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0010-typescript-toolchain.md), [quickening#11](https://github.com/vixygrey/quickening/issues/11)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/toolchains.md).

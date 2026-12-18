@@ -7,7 +7,7 @@ scope: estate
 
 # Requirement areas
 
-In the context of requirements documents thousands of words long, facing repositories that mix risky and ordinary code, we chose optional files per area, each anchored or not, over one rigour level per repository, to keep requirements reviewable and strict only where the risk is, accepting one more format to learn.
+Requirements live in optional files per area, each anchored to tests or not, rather than in one rigour level per repository. Requirements stay short enough to review, and strict only where the risk is. The cost is one more format to learn.
 
 ## Decision
 
@@ -35,3 +35,4 @@ In the context of requirements documents thousands of words long, facing reposit
 ## History
 
 - 2026-12-18: first recorded ([quickening#84](https://github.com/vixygrey/quickening/issues/84), #1).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/requirement-areas.md).

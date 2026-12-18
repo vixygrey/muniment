@@ -7,7 +7,7 @@ scope: estate
 
 # Issue forms and pull request template
 
-In the context of every change starting with an issue, facing rooms that each named their issue types differently and had no pull request template, we chose three shared issue forms and one pull request template over each room's own set, so a contributor who knows one room knows them all, accepting that a room's own fields live only in that room.
+Every repository files issues with the same three forms, Grievance, Petition, and Writ, and shares one pull request template, rather than each naming its own. A contributor who knows one repository knows them all. The cost is that a repository's own fields live only in that repository.
 
 ## Decision
 
@@ -32,3 +32,4 @@ In the context of every change starting with an issue, facing rooms that each na
 ## History
 
 - 2026-12-13: first recorded (Quickening [ADR-0004](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0004-issue-and-pull-request-templates.md), [quickening#14](https://github.com/vixygrey/quickening/issues/14)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/issue-forms.md).

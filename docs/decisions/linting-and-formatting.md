@@ -7,7 +7,7 @@ scope: estate
 
 # Linting and formatting
 
-In the context of Node projects whose type checks missed unhandled promises and `any`, facing a choice between type-aware linting and TypeScript 7's faster compiler, we chose ESLint with typescript-eslint's strict type-checked rules and Prettier, on TypeScript 6, over linting without types, to enforce the rules AGENTS.md states, accepting TypeScript 6 until typescript-eslint supports 7.
+Node projects lint with ESLint and typescript-eslint's strict type-checked rules and format with Prettier, rather than linting without types, and Markdown is linted with rumdl. Type-aware rules catch unhandled promises and `any`, which type checks miss. The cost is staying on TypeScript 6 until typescript-eslint supports 7.
 
 ## Decision
 
@@ -33,3 +33,4 @@ In the context of Node projects whose type checks missed unhandled promises and 
 
 - 2026-12-14: one Markdown lint configuration with line length off (Quickening [ADR-0015](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0015-markdown-lint.md), [quickening#60](https://github.com/vixygrey/quickening/issues/60)); Quickening's own CI check stays there.
 - 2026-12-14: ESLint and Prettier in Node projects (Quickening [ADR-0014](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0014-linting-and-formatting.md), [quickening#54](https://github.com/vixygrey/quickening/issues/54)).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/linting-and-formatting.md).

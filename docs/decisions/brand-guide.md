@@ -7,7 +7,7 @@ scope: estate
 
 # Brand guide
 
-In the context of every room following one visual theme and one set of theme rules, facing copies that drift between rooms, we chose one master guide in Muniment that every room links to over copies in each room, so a change is one pull request, accepting that an agent that doesn't follow links sees only the link.
+Every repository follows one master brand guide and one set of theme rules, kept in Muniment's `.assets/BRAND.md`, and links to them rather than keeping a copy. A change to the theme is one pull request, and no copy drifts. The cost is that an agent that doesn't follow links sees only the link.
 
 ## Decision
 
@@ -33,3 +33,4 @@ In the context of every room following one visual theme and one set of theme rul
 
 - 2026-12-13: the theme rules live in the master guide in vixygrey/vixygrey (Quickening [ADR-0003](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0003-theme-rules-in-master-guide.md), [quickening#1](https://github.com/vixygrey/quickening/issues/1)).
 - 2026-12-18: the master guide moves to Muniment (#2).
+- 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/brand-guide.md).
