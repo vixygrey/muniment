@@ -2,24 +2,27 @@
 
 Each file records the current decision on one topic, in the format [decision-records.md](decision-records.md) sets out.
 Records with `scope: estate` bind every repository on the estate; other repositories link to them and keep no copy.
-To add one, copy [_template.md](_template.md) to `<topic>.md` and add a row below.
-This index is kept by hand until Hedgewitch generates it ([vixygrey/hedgewitch#58](https://github.com/vixygrey/hedgewitch/issues/58)).
+To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewitch tend --index` to write its row in the table below, which Hedgewitch generates.
 
-| Topic | Decision | Scope | Status |
+<!-- tend:topics -->
+
+| Topic | Area | Scope | Status |
 | :--- | :--- | :--- | :--- |
-| [brand-guide](brand-guide.md) | The estate's master brand guide and theme rules live in Muniment, and rooms link to them | estate | Accepted |
-| [ci](ci.md) | Every repository with checks runs exactly its AGENTS.md checks in CI, with Actions pinned to commit SHAs | estate | Accepted |
-| [decision-records](decision-records.md) | Decisions are recorded in one rewritable file per topic, above a threshold | estate | Accepted |
-| [dependency-cooldown](dependency-cooldown.md) | Package versions younger than 7 days are refused, by Dependabot and by pnpm | estate | Accepted |
-| [gh-commands](gh-commands.md) | A short, named list of gh commands runs without asking; every other one needs approval | estate | Accepted |
-| [issue-forms](issue-forms.md) | Every repository files issues as a Grievance, Petition, or Writ, and shares one pull request template | estate | Accepted |
-| [landing](landing.md) | Pull requests land as GitHub merge commits, with no bypass of the rules on main | estate | Accepted |
-| [line-endings](line-endings.md) | Every text file is stored with LF, through .gitattributes | estate | Accepted |
-| [linting-and-formatting](linting-and-formatting.md) | Node projects lint with type-aware ESLint and format with Prettier; Markdown is linted with rumdl | estate | Accepted |
-| [requirement-areas](requirement-areas.md) | Requirements live in optional files per area, each anchored to tests or not | estate | Accepted |
-| [secret-scanning](secret-scanning.md) | gitleaks scans every commit and every push, through pre-commit hooks | estate | Accepted |
-| [toolchains](toolchains.md) | Toolchains and packages are pinned exactly, and Dependabot keeps every pin current | estate | Accepted |
-| [version-control](version-control.md) | git is the only version control tool | estate | Accepted |
+| [Brand guide](brand-guide.md) | brand | estate | Accepted |
+| [Continuous integration](ci.md) | ci | estate | Accepted |
+| [Decision records](decision-records.md) | process | estate | Accepted |
+| [Dependency cooldown](dependency-cooldown.md) | process | estate | Accepted |
+| [gh commands](gh-commands.md) | process | estate | Accepted |
+| [Issue forms and pull request template](issue-forms.md) | process | estate | Accepted |
+| [Landing pull requests](landing.md) | process | estate | Accepted |
+| [Line endings](line-endings.md) | process | estate | Accepted |
+| [Linting and formatting](linting-and-formatting.md) | process | estate | Accepted |
+| [Requirement areas](requirement-areas.md) | process | estate | Accepted |
+| [Secret scanning](secret-scanning.md) | process | estate | Accepted |
+| [Toolchains and pins](toolchains.md) | dependencies | estate | Accepted |
+| [Version control](version-control.md) | process | estate | Accepted |
+
+<!-- /tend:topics -->
 
 ## Former numbers
 
