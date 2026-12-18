@@ -19,5 +19,4 @@ Muniment keeps the rules every repository on the estate shares: the estate-wide 
 
 ## License
 
-Not chosen yet.
-Without a `LICENSE` file, default copyright applies, so nobody else has permission to use, change, or share this code.
+[MIT](LICENSE).
