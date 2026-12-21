@@ -21,6 +21,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Glossary](glossary.md) | process | estate | Accepted |
 | [Issue forms and pull request template](issue-forms.md) | process | estate | Accepted |
 | [Landing pull requests](landing.md) | process | estate | Accepted |
+| [Licence policy](licence-policy.md) | process | estate | Accepted |
 | [Line endings](line-endings.md) | process | estate | Accepted |
 | [Linting and formatting](linting-and-formatting.md) | process | estate | Accepted |
 | [Project documents](project-documents.md) | process | estate | Accepted |
