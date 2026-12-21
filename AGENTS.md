@@ -29,7 +29,7 @@ Add a row whenever a decision record governs a specific area of the code.
 Documents are layered; derived documents must never contradict their sources.
 
 1. `docs/decisions/<topic>.md`: design decisions, recorded only above the threshold in [decision-records.md](docs/decisions/decision-records.md).
-   **A changed decision is rewritten in place**, after the maintainer approves its decision paragraph in the issue, with a dated History line that links the last commit holding the old text.
+   **A changed decision is rewritten in place**, after the maintainer approves its new text in the issue ([approval.md](docs/decisions/approval.md)), before any code, with a dated History line that links the last commit holding the old text.
 2. Everything else: the other documents and the code.
 
 Behavior changes start in the documents. Code follows.
