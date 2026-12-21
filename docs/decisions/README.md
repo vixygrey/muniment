@@ -8,6 +8,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 
 | Topic | Area | Scope | Status |
 | :--- | :--- | :--- | :--- |
+| [Approval before code](approval.md) | process | estate | Accepted |
 | [Brand guide](brand-guide.md) | brand | estate | Accepted |
 | [Continuous integration](ci.md) | ci | estate | Accepted |
 | [Decision records](decision-records.md) | process | estate | Accepted |

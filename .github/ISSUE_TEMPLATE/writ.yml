@@ -29,6 +29,11 @@ body:
     validations:
       required: true
   - type: textarea
+    id: changes
+    attributes:
+      label: Proposed decision and requirement changes
+      description: Optional. Needed when a decision record changes, or a requirement is added, retired, or changed in meaning. The record's paragraph and rules, and each requirement's ID and new text, for the maintainer to approve here before any code (docs/decisions/approval.md).
+  - type: textarea
     id: decisions
     attributes:
       label: Decision records
