@@ -16,6 +16,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Cold read](cold-read.md) | process | estate | Accepted |
 | [Data inventory](data-inventory.md) | process | estate | Accepted |
 | [Decision records](decision-records.md) | process | estate | Accepted |
+| [Defect traceability](defect-traceability.md) | process | estate | Accepted |
 | [Dependency cooldown](dependency-cooldown.md) | process | estate | Accepted |
 | [Design documents](design-documents.md) | process | estate | Accepted |
 | [Formats and test vectors](formats-and-vectors.md) | process | estate | Accepted |

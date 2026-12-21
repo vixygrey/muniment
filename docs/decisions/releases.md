@@ -13,24 +13,26 @@ The cost is a section that depends on History lines being kept.
 
 ## Decision
 
-- In a repository that tags releases, a release is a signed, annotated tag, and its message is the release's notes; any GitHub release has that message as its body, unchanged.
+- In a repository that tags releases, a release is a signed, annotated tag, and its message is the notes; any GitHub release has that message as its body, unchanged.
 - The notes open with at least one line on what changed for users, or that nothing did.
 - After one blank line, they end with the output of `hedgewitch tend --history`, run on the released commit against the newest release tag it can reach, or against none for a first release.
 - That output starts `Spec changes:`, lists each History line this repository's records, areas, and threat model gained, with its file, or says `Spec changes: none.`.
 - It is pasted unedited, and the tag made with `--cleanup=verbatim`.
-- Releases tagged before the repository's CI pins a Hedgewitch with `--history` have no section.
+- Releases before the repository's CI pins a Hedgewitch with `--history` have no section.
+- In audited repositories, `Known issues:` ([defect-traceability](defect-traceability.md)) precedes the output.
 
 ## Options considered
 
-- **A gathered section beside the summary (chosen):** a complete trail, at no writing cost.
-- **The summary alone:** a reviewer must diff the documents to find what changed.
+- **A gathered section beside the summary (chosen):** a complete trail, free to write.
+- **The summary alone:** reviewers diff the documents themselves.
 - **A changelog file:** one more document to keep in step.
 
 ## Consequences
 
-- A change made without its History line is missing from the notes.
+- A change without its History line is missing from the notes.
 - Hedgewitch defines the output's line format and order (vixygrey/hedgewitch#95).
 
 ## History
 
 - 2026-12-21: first recorded (#25).
+- 2026-12-21: audited repositories add `Known issues:`, and five lines are shortened to make room (#33); [the old text](https://github.com/vixygrey/muniment/blob/170e9a04e13abc18fbd4a8879fc6e75d90428ecc/docs/decisions/releases.md).
