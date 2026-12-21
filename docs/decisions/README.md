@@ -10,10 +10,13 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | :--- | :--- | :--- | :--- |
 | [Approval before code](approval.md) | process | estate | Accepted |
 | [Audited profile](audited-profile.md) | process | estate | Accepted |
+| [Authorship and review](authorship-and-review.md) | process | estate | Accepted |
 | [Brand guide](brand-guide.md) | brand | estate | Accepted |
 | [Continuous integration](ci.md) | ci | estate | Accepted |
 | [Cold read](cold-read.md) | process | estate | Accepted |
+| [Data inventory](data-inventory.md) | process | estate | Accepted |
 | [Decision records](decision-records.md) | process | estate | Accepted |
+| [Defect traceability](defect-traceability.md) | process | estate | Accepted |
 | [Dependency cooldown](dependency-cooldown.md) | process | estate | Accepted |
 | [Design documents](design-documents.md) | process | estate | Accepted |
 | [Formats and test vectors](formats-and-vectors.md) | process | estate | Accepted |
@@ -21,9 +24,11 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Glossary](glossary.md) | process | estate | Accepted |
 | [Issue forms and pull request template](issue-forms.md) | process | estate | Accepted |
 | [Landing pull requests](landing.md) | process | estate | Accepted |
+| [Licence policy](licence-policy.md) | process | estate | Accepted |
 | [Line endings](line-endings.md) | process | estate | Accepted |
 | [Linting and formatting](linting-and-formatting.md) | process | estate | Accepted |
 | [Project documents](project-documents.md) | process | estate | Accepted |
+| [Release evidence](release-evidence.md) | process | estate | Accepted |
 | [Releases](releases.md) | process | estate | Accepted |
 | [Requirement areas](requirement-areas.md) | process | estate | Accepted |
 | [Requirement IDs](requirement-ids.md) | process | estate | Accepted |
