@@ -23,7 +23,7 @@ The cost is one more list to keep current.
   - **Runbooks**, `docs/runbooks/`: something deployed and operated.
   - **Data inventory**, `docs/data-inventory.md`: personal data handled (#32).
   - **AI declaration**, `AI-DECLARATION.md`: AI tools used in the work (#31).
-- The audited profile (#28) requires the data inventory and the AI declaration.
+- The [audited profile](audited-profile.md) requires the data inventory and the AI declaration.
 - Other documents are allowed and unchecked; one in a second repository is a reason to list it.
 - `tasks.md` is retired: work lives in issues and milestones.
 

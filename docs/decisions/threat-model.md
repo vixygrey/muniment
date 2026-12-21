@@ -17,7 +17,7 @@ The cost is upkeep as requirements change.
 - Each threat has a `THREAT-N` ID, kept as [requirement-ids](requirement-ids.md) sets out, a type (security, privacy, or safety), and a strength.
 - A threat cites the requirement IDs that counter it, or says Accepted, with a one-line reason, who accepted it, and a review-by date.
 - Themed names may sit in a column of their own; the ID stays plain.
-- The audited profile (#28) requires a threat model.
+- The [audited profile](audited-profile.md) requires a threat model.
 
 ## Options considered
 
