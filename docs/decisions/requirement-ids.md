@@ -18,7 +18,7 @@ The cost is gaps in the numbering, and a History section to keep.
 - A removed requirement is retired: `YYYY-MM-DD: retired VAULT-7, <why> (#n)`, or `retired VAULT-7, now CHAIN-3` when it moved.
 - IDs are never reused or renumbered; a new requirement takes the next number above the highest ever used.
 - A split area's new file takes its own prefix and its share of `paths`, and each requirement that moves is retired with a pointer.
-- Threat IDs follow the same rules (#21).
+- Threat IDs follow the same rules ([threat-model](threat-model.md)).
 
 ## Options considered
 
