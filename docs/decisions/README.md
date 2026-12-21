@@ -8,6 +8,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 
 | Topic | Area | Scope | Status |
 | :--- | :--- | :--- | :--- |
+| [Agent neutrality](agent-neutrality.md) | process | estate | Accepted |
 | [Approval before code](approval.md) | process | estate | Accepted |
 | [Audited profile](audited-profile.md) | process | estate | Accepted |
 | [Authorship and review](authorship-and-review.md) | process | estate | Accepted |

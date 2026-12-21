@@ -20,8 +20,16 @@ Muniment keeps the rules every repository on the estate shares: the estate-wide 
 ## Cold read
 
 The shared [cold-read](docs/decisions/cold-read.md) prompt is [`skills/cold-read/SKILL.md`](skills/cold-read/SKILL.md).
-To use it as a Claude Code skill, link that folder into `~/.claude/skills/`, for example `ln -s "$PWD/skills/cold-read" ~/.claude/skills/cold-read` from a Muniment checkout, then ask for a cold read of an issue's draft.
-Without Claude Code, follow its steps by hand.
+It is an Agent Skills `SKILL.md`, so any agent that reads skills can use it ([agent-neutrality](docs/decisions/agent-neutrality.md)).
+From the checkout's root, link that folder into your agent's skills directory, creating the directory first if it's missing, then ask for a cold read of an issue's draft:
+
+| Agent | Command |
+| --- | --- |
+| Claude Code | `mkdir -p ~/.claude/skills && ln -s "$PWD/skills/cold-read" ~/.claude/skills/cold-read` |
+| OMP | `mkdir -p ~/.omp/agent/skills && ln -s "$PWD/skills/cold-read" ~/.omp/agent/skills/cold-read` |
+| By hand | Follow the skill's steps yourself. |
+
+Keep `main` checked out, since the skill is read from it; pull to update the skill.
 
 ## License
 
