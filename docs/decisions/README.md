@@ -15,6 +15,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Dependency cooldown](dependency-cooldown.md) | process | estate | Accepted |
 | [Design documents](design-documents.md) | process | estate | Accepted |
 | [gh commands](gh-commands.md) | process | estate | Accepted |
+| [Glossary](glossary.md) | process | estate | Accepted |
 | [Issue forms and pull request template](issue-forms.md) | process | estate | Accepted |
 | [Landing pull requests](landing.md) | process | estate | Accepted |
 | [Line endings](line-endings.md) | process | estate | Accepted |

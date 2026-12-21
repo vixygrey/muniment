@@ -18,7 +18,7 @@ The cost is one more list to keep current.
   - **Overview**, `docs/overview.md`: more than one component or service.
   - **Design**, `docs/design.md` or `docs/design/`: as [design-documents](design-documents.md) sets out.
   - **Formats**, `docs/formats/`: a format other tools read, with its test vectors (#19).
-  - **Glossary**, `docs/glossary.md`: terms with precise meanings (#20).
+  - **Glossary**, `docs/glossary.md`: terms with precise meanings ([glossary](glossary.md)).
   - **Threat model**, `docs/threat-model.md`: secrets, untrusted input, or an exposed service (#21).
   - **Runbooks**, `docs/runbooks/`: something deployed and operated.
   - **Data inventory**, `docs/data-inventory.md`: personal data handled (#32).
