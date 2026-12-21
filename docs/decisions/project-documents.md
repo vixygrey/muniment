@@ -16,7 +16,7 @@ The cost is one more list to keep current.
 - A repository keeps a listed document once its trigger applies, at its location:
   - **Vision**, `docs/vision.md`: a scope to defend.
   - **Overview**, `docs/overview.md`: more than one component or service.
-  - **Design**, `docs/design.md` or `docs/design/`: as design-documents sets out (#22).
+  - **Design**, `docs/design.md` or `docs/design/`: as [design-documents](design-documents.md) sets out.
   - **Formats**, `docs/formats/`: a format other tools read, with its test vectors (#19).
   - **Glossary**, `docs/glossary.md`: terms with precise meanings (#20).
   - **Threat model**, `docs/threat-model.md`: secrets, untrusted input, or an exposed service (#21).
