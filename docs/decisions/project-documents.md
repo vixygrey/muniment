@@ -22,7 +22,7 @@ The cost is one more list to keep current.
   - **Threat model**, `docs/threat-model.md`: secrets, untrusted input, or acting on someone's behalf ([threat-model](threat-model.md)).
   - **Runbooks**, `docs/runbooks/`: something deployed and operated.
   - **Data inventory**, `docs/data-inventory.md`: personal data handled (#32).
-  - **AI declaration**, `AI-DECLARATION.md`: AI tools used in the work (#31).
+  - **AI declaration**, `AI-DECLARATION.md`: AI tools used in the work ([authorship-and-review](authorship-and-review.md)).
 - The [audited profile](audited-profile.md) requires the data inventory and the AI declaration.
 - Other documents are allowed and unchecked; one in a second repository is a reason to list it.
 - `tasks.md` is retired: work lives in issues and milestones.
