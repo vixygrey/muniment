@@ -18,6 +18,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Landing pull requests](landing.md) | process | estate | Accepted |
 | [Line endings](line-endings.md) | process | estate | Accepted |
 | [Linting and formatting](linting-and-formatting.md) | process | estate | Accepted |
+| [Project documents](project-documents.md) | process | estate | Accepted |
 | [Requirement areas](requirement-areas.md) | process | estate | Accepted |
 | [Requirement IDs](requirement-ids.md) | process | estate | Accepted |
 | [Requirement metadata](requirement-metadata.md) | process | estate | Accepted |
