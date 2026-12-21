@@ -24,6 +24,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Requirement IDs](requirement-ids.md) | process | estate | Accepted |
 | [Requirement metadata](requirement-metadata.md) | process | estate | Accepted |
 | [Secret scanning](secret-scanning.md) | process | estate | Accepted |
+| [Status](status.md) | process | estate | Accepted |
 | [Toolchains and pins](toolchains.md) | dependencies | estate | Accepted |
 | [Version control](version-control.md) | process | estate | Accepted |
 

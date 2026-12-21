@@ -7,8 +7,7 @@ People should start with the [README](README.md), [CONTRIBUTING.md](CONTRIBUTING
 
 Muniment keeps the rules every repository on the estate shares: the estate-wide decision records, and the theme rules and master brand guide.
 
-**Current status: in use.**
-The estate-wide decision records are in [docs/decisions/](docs/decisions/), and the estate's master brand guide and theme rules in [.assets/BRAND.md](.assets/BRAND.md).
+**Current status: in use.** The details are in the [README](README.md).
 The accepted decisions are in [docs/decisions/](docs/decisions/).
 Records with `scope: estate` bind every repository on the estate: a change to one changes the estate's rules, and Quickening's templates and each existing repository follow through their own issues.
 Update this section as soon as that stops being true.
