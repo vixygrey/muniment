@@ -181,8 +181,12 @@ Say what the command will do and wait for a yes; approval for one command never 
 
 ## Checks
 
-Write the commands that run every check (formatting, lint, and tests) here, as soon as the project has any.
-Run them all before every pull request.
+```sh
+hedgewitch tend       # decision records and requirement areas, with the Hedgewitch release CI pins
+```
+
+Run it before every pull request; the CI workflow in `.github/workflows/ci.yml` runs it on every pull request and every push to `main`.
+Install the release that workflow names from Hedgewitch's [Releases](https://github.com/vixygrey/hedgewitch/releases) page, checked against its `SHA256SUMS`.
 
 ## When you're unsure
 
