@@ -16,7 +16,7 @@ The cost is two shapes of repository to maintain.
 - The profile is on while `docs/decisions/audited.md` is a full record with `scope: repo` and `status: accepted`; its frontmatter `sources` are the default for areas without their own.
 - It switches on, each once its record is accepted:
   - [requirement-metadata](requirement-metadata.md) and the [threat model](threat-model.md);
-  - [release evidence](release-evidence.md), the [licence allow-list](licence-policy.md), [authorship and review](authorship-and-review.md), the data inventory (#32), and defect traceability (#33).
+  - [release evidence](release-evidence.md), the [licence allow-list](licence-policy.md), [authorship and review](authorship-and-review.md), the [data inventory](data-inventory.md), and defect traceability (#33).
 - With the profile, each listed document must exist and its checks fail; without it, they are optional and warn. Every other `tend` check fails everywhere.
 - `quickening new --audited` (vixygrey/quickening#113) and `hedgewitch tend --adopt audited` (vixygrey/hedgewitch#99) write a proposed `audited.md` and the listed documents' templates.
 
