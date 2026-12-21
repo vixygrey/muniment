@@ -17,27 +17,41 @@ Don't add anything from the repository: no code, no design documents, no other r
 
 ## 2. Hand it to a reader without context
 
-Run the reader as its own session, started outside any repository, so no project instructions, memory, or files load, and with no tools.
-Put the reader's instructions below, then the draft, then its format references, into one file, each part under a line `=== Instructions ===`, `=== The text ===`, or `=== Format reference: <name> ===`, and run, in Claude Code:
+The reader needs:
+
+- its own session, started in an empty temporary directory outside any repository;
+- no tools, and no context files, rules, skills, extensions, MCP servers, or memory beyond what the agent loads for every session (see below);
+- a model you chose, pinned with the agent's model option;
+- the system prompt `You read text cold.`;
+- one input file: the reader's instructions below, then the draft, then its format references, each part under a line `=== Instructions ===`, `=== The text ===`, or `=== Format reference: <name> ===`.
+
+Build the input file once:
 
 ```sh
 input=$(mktemp)
 cat instructions.md draft.md references.md > "$input"   # the three parts, with their lines
-cd "$(mktemp -d)" && claude -p --tools "" --setting-sources "" --strict-mcp-config \
-  --no-session-persistence --system-prompt "You read text cold." < "$input"
 ```
 
-Don't use a subagent: it loads the project's instructions.
-Without Claude Code, paste the file into a new conversation with no project, memory, files, or tools, or note which tools were on.
+Then run the recipe for your agent, with the model you chose. Each sends the agent's own messages to standard error, so standard output holds only the reader's answer:
+
+| Agent | Command |
+| --- | --- |
+| Claude Code | `cd "$(mktemp -d)" && claude -p --model <model> --tools "" --setting-sources "" --strict-mcp-config --no-session-persistence --system-prompt "You read text cold." < "$input" 2>/dev/null` |
+| OMP | `cd "$(mktemp -d)" && omp -p --model <provider/model> --no-tools --tools= --no-context-files --no-rules --no-skills --no-extensions --no-session --no-lsp --system-prompt "You read text cold." < "$input" 2>/dev/null` |
+| By hand | Paste the file into a new conversation with no project, memory, files, or tools; if tools can't be turned off, note which were on. |
+
+Don't start the reader from inside another session, as a subagent, task, or similar: it loads the project's instructions.
+OMP's `--no-tools` also loads no MCP servers or memory.
 
 The reader's output starts with what it was given besides the file and the system prompt, so a read that wasn't cold shows it.
-Context that loads for every session, such as user-level instructions or account details, is a known limit: it is reported, not removed.
+Context that every session of an agent loads, such as its built-in prompt, user-level instructions, or account details, is a known limit: it is reported, not removed.
+An agent can fall back to another model when the chosen one fails, so the post names the model that read, from the reader's first section.
 Post that section with the list, private values such as email addresses redacted.
 
 ### The reader's instructions
 
 > You are about to implement and test the text below, and this text is all you will ever be told about it.
-> First, say whether you were given anything besides it and the system prompt, such as project instructions, memory, or files, and quote it, redacting private values such as email addresses, or say "Nothing else."
+> First, say which model you are, and whether you were given anything besides it and the system prompt, such as project instructions, memory, or files, and quote it, redacting private values such as email addresses, or say "Nothing else."
 > Read it as its format reference says it should be read.
 > List every assumption you had to make to know exactly what to build or how to test it:
 >
@@ -49,6 +63,7 @@ Post that section with the list, private values such as email addresses redacted
 >
 > For each assumption, give the ID or paragraph it comes from, quote the words, say what you assumed, and suggest wording that would make the assumption unnecessary.
 > Number them. If there are none, say "No assumptions."
+> Don't implement or run anything now: your whole answer is this list.
 > Don't comment on style, and don't suggest new behaviour.
 
 ## 3. Answer every assumption
