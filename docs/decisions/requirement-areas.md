@@ -1,38 +1,40 @@
 ---
 status: accepted
-date: 2026-12-18
+date: 2026-12-21
 area: process
 scope: estate
 ---
 
 # Requirement areas
 
-Requirements live in optional files per area, each anchored to tests or not, rather than in one rigour level per repository. Requirements stay short enough to review, and strict only where the risk is. The cost is one more format to learn.
+Requirements live in optional area files, each anchored to tests or not, one behaviour each in the EARS form, rather than one rigour level per repository.
+They stay reviewable, and strict only where the risk is.
+The cost is a format to learn.
 
 ## Decision
 
-- Requirements live in `docs/requirements/<area>.md`; a repository has none until someone writes one.
-- Frontmatter names the `area`, the code `paths` it governs, and whether it is `anchored`.
-- A file holds at most 800 words and about 15 requirements, each one or two sentences using MUST, SHOULD, or MAY, with an ID in the area's prefix, such as `VAULT-3`.
-- Sections: purpose, requirements with scenarios, non-goals, related decisions. No implementation.
-- Every requirement names a `Test:` or a `Check:`.
-- In an anchored area, every `Test:` names a test the repository's test-listing command prints, and a pull request touching `paths` also touches the area file.
-- Existing contract documents become area files.
+- Requirements live in `docs/requirements/<area>.md`, once a repository needs them.
+- Frontmatter names the `area`, the code `paths` it governs, and whether it is `anchored`; [requirement-metadata](requirement-metadata.md) adds the rest.
+- An area holds at most 800 words and about 15 requirements; past that, it splits by subject.
+- Sections: purpose, requirements, non-goals, related decisions, and an optional History ([requirement-ids](requirement-ids.md)). No implementation.
+- A requirement is one behaviour, with an ID such as `VAULT-3`, in the EARS form: "When, While, or If <condition>, the <subject> MUST, SHOULD, or MAY <response>", or "The <subject> MUST <response>".
+- Every requirement names a `Test:` or a `Check:`; an optional `Example:` line gives concrete values where wording alone is ambiguous.
+- In an anchored area, every `Test:` names a listed test, and a pull request touching `paths` touches the area.
 
 ## Options considered
 
 - **Areas, each anchored or not (chosen):** strict only where needed.
-- **One level per repository:** too strict or too loose for mixed repositories.
-- **One requirements document per repository:** too long to review.
+- **One level per repository:** too strict or too loose.
+- **One document per repository:** too long to review.
 
 ## Consequences
 
-- A pull request's diff of an area file is the requirements change; there is no changes folder.
-- Anchored checks run in CI after the tests, which costs CI time.
-- Without a test runner, anchored areas use only `Check:`.
-- Vague words with no number nearby, such as "fast", draw a warning.
+- An area's diff is the requirements change.
+- `tend` checks anchored tests after the tests run; without a test runner, anchored areas use only `Check:`.
+- `tend` warns at 700 words, and on a vague word, including a repository's own, with no number in its sentence.
 
 ## History
 
 - 2026-12-18: first recorded ([quickening#84](https://github.com/vixygrey/quickening/issues/84), #1).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/requirement-areas.md).
+- 2026-12-21: the EARS form, one behaviour per requirement, and splitting by subject replace scenarios; History and IDs move to [requirement-ids](requirement-ids.md), and metadata to [requirement-metadata](requirement-metadata.md) (#15); [the old text](https://github.com/vixygrey/muniment/blob/ab4f6a232c90b5c678d27a6072ce4198184282d3/docs/decisions/requirement-areas.md).
