@@ -27,7 +27,7 @@ The cost is a few lines per area, and a link per requirement.
 
 ## Consequences
 
-- Missing metadata fails in a repository under the audited profile (#28), and warns elsewhere.
+- Missing metadata fails in a repository under the [audited profile](audited-profile.md), and warns elsewhere.
 - `tend --matrix` prints every requirement with its metadata and tests as a traceability matrix.
 
 ## History
