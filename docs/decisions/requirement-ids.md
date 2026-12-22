@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-21
 area: process
 scope: estate
 ---
@@ -13,9 +12,9 @@ The cost is gaps in the numbering, and a History section to keep.
 
 ## Decision
 
-- An area's `## History` follows the decision records' line format, outside the area's word count.
+- An area's `## History` follows [record-format](record-format.md)'s line format, outside the area's word count.
 - A line is needed when a requirement is added, retired, or changed in meaning, not for wording.
-- A removed requirement is retired: `YYYY-MM-DD: retired VAULT-7, <why> (#n)`, or `retired VAULT-7, now CHAIN-3` when it moved.
+- A removed requirement is retired: `YYYY-MM-DD: retired VAULT-7, because <why> (#n); [the old text](<link>).`, with `now CHAIN-3` as the reason when it moved.
 - IDs are never reused or renumbered; a new requirement takes the next number above the highest ever used.
 - A split area's new file takes its own prefix and its share of `paths`, and each requirement that moves is retired with a pointer.
 - Threat IDs follow the same rules ([threat-model](threat-model.md)).
@@ -29,8 +28,9 @@ The cost is gaps in the numbering, and a History section to keep.
 ## Consequences
 
 - `tend` fails a gap in an area's IDs with no retirement line, a reused ID, and an ID removed since the base without one.
-- Areas without a History section start one at their next added, changed, or retired requirement.
+- An area lacking History starts one on adopting this, dated and numbered from its first merge, so release notes list new areas.
 
 ## History
 
 - 2026-12-21: first recorded, from [requirement-areas](requirement-areas.md) (#15).
+- 2026-12-22: every area opens its History with a first-recorded line, because release notes list only History lines and new areas had none (#53); [the old text](https://github.com/vixygrey/muniment/blob/e0dd8cbf6254d4cd8d325c93f6fbcad2785103e1/docs/decisions/requirement-ids.md).

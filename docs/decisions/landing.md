@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-18
 area: process
 scope: estate
 ---
@@ -31,6 +30,6 @@ Every repository lands pull requests as GitHub merge commits, so each commit kee
 
 ## History
 
-- 2026-12-14: pull requests land through Quickening's Land workflow (Quickening [ADR-0020](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0020-land-workflow.md), [quickening#71](https://github.com/vixygrey/quickening/issues/71)).
+- 2026-12-14: first recorded, from Quickening's [ADR-0020](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0020-land-workflow.md), with pull requests landing through Quickening's Land workflow ([quickening#71](https://github.com/vixygrey/quickening/issues/71)).
 - 2026-12-17: merge commits replace the Land workflow (Quickening [ADR-0022](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0022-merge-commits.md), [quickening#82](https://github.com/vixygrey/quickening/issues/82)).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/landing.md).

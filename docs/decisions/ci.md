@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-18
 area: ci
 scope: estate
 ---
@@ -32,6 +31,6 @@ Every repository with checks runs exactly the checks its AGENTS.md lists in a CI
 
 ## History
 
-- 2026-12-13: first recorded, with Quickening's own check of its templates, which stays in Quickening (Quickening [ADR-0012](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0012-ci-workflows.md), [quickening#45](https://github.com/vixygrey/quickening/issues/45)).
+- 2026-12-13: first recorded, from Quickening's [ADR-0012](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0012-ci-workflows.md), whose check of Quickening's own templates stays there ([quickening#45](https://github.com/vixygrey/quickening/issues/45)).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/ci.md).
 - 2026-12-21: every repository with decision records or requirement areas runs `hedgewitch tend` in CI (#14); [the old text](https://github.com/vixygrey/muniment/blob/4e6b0029abb59848a1498df783413325b6f55d75/docs/decisions/ci.md).

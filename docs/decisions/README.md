@@ -29,6 +29,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Line endings](line-endings.md) | process | estate | Accepted |
 | [Linting and formatting](linting-and-formatting.md) | process | estate | Accepted |
 | [Project documents](project-documents.md) | process | estate | Accepted |
+| [Record format](record-format.md) | process | estate | Accepted |
 | [Release evidence](release-evidence.md) | process | estate | Accepted |
 | [Releases](releases.md) | process | estate | Accepted |
 | [Requirement areas](requirement-areas.md) | process | estate | Accepted |

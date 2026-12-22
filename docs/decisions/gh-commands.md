@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-18
 area: process
 scope: estate
 ---
@@ -29,6 +28,6 @@ Agents run a short, named list of gh commands without asking, and every other gh
 
 ## History
 
-- 2026-12-13: every `gh` command needs approval (Quickening [ADR-0008](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0008-jj-by-default.md), [quickening#25](https://github.com/vixygrey/quickening/issues/25)).
+- 2026-12-13: first recorded, from Quickening's [ADR-0008](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0008-jj-by-default.md), with every `gh` command needing approval ([quickening#25](https://github.com/vixygrey/quickening/issues/25)).
 - 2026-12-14: the named list (Quickening [ADR-0017](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0017-gh-commands-without-asking.md), [quickening#65](https://github.com/vixygrey/quickening/issues/65)).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/gh-commands.md).
