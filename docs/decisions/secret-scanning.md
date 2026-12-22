@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-18
 area: process
 scope: estate
 ---
@@ -31,7 +30,7 @@ Every repository scans for secrets with gitleaks through pre-commit, before each
 
 ## History
 
-- 2026-12-14: scans at commit with git and at push through `jj push` (Quickening [ADR-0013](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0013-secret-scanning.md), [quickening#56](https://github.com/vixygrey/quickening/issues/56)).
+- 2026-12-14: first recorded, from Quickening's [ADR-0013](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0013-secret-scanning.md), with scans at commit with git and at push through `jj push` ([quickening#56](https://github.com/vixygrey/quickening/issues/56)).
 - 2026-12-14: the push scan always runs (Quickening [ADR-0018](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0018-push-scan-always-runs.md), [quickening#67](https://github.com/vixygrey/quickening/issues/67)).
 - 2026-12-16: the push scan runs through git's installed hook (Quickening [ADR-0021](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0021-git-alone.md), [quickening#80](https://github.com/vixygrey/quickening/issues/80)).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/secret-scanning.md).

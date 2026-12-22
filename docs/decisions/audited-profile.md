@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-21
 area: process
 scope: estate
 ---
@@ -13,7 +12,7 @@ The cost is two shapes of repository to maintain.
 
 ## Decision
 
-- The profile is on while `docs/decisions/audited.md` is a full record with `scope: repo` and `status: accepted`; its frontmatter `sources` are the default for areas without their own.
+- The profile is on while `docs/decisions/audited.md` is a record passing every [record-format](record-format.md) check, with `scope: repo` and `status: accepted`. Its frontmatter `sources` are the default for areas without their own; `adopted: YYYY-MM-DD`, required, is the first UTC day whose releases owe evidence.
 - It switches on, each once its record is accepted:
   - [requirement-metadata](requirement-metadata.md) and the [threat model](threat-model.md);
   - [release evidence](release-evidence.md), the [licence allow-list](licence-policy.md), [authorship and review](authorship-and-review.md), the [data inventory](data-inventory.md), and [defect traceability](defect-traceability.md).
@@ -28,9 +27,10 @@ The cost is two shapes of repository to maintain.
 
 ## Consequences
 
-- A repository leaves the profile by rewriting `audited.md` in place with another status, approved like any record.
+- A repository leaves the profile by deleting `audited.md`, in a pull request whose issue says why, approved like any record.
 - Malefica, Hexward, Briarcrypt, and Wychhollow adopt it through their own issues.
 
 ## History
 
 - 2026-12-21: first recorded (#28).
+- 2026-12-22: `audited.md` names the day evidence starts in `adopted`, because records no longer carry `date`, and leaving the profile deletes it, because an accepted record stays `accepted` (#53); [the old text](https://github.com/vixygrey/muniment/blob/e0dd8cbf6254d4cd8d325c93f6fbcad2785103e1/docs/decisions/audited-profile.md).

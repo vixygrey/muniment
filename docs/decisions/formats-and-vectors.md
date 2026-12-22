@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-21
 area: process
 scope: estate
 ---
@@ -8,29 +7,30 @@ scope: estate
 # Formats and test vectors
 
 A format other tools read has a byte-level reference in `docs/formats/` and test vectors with expected results that the repository's own tests read, rather than examples in prose alone.
-Outside verifiers can show they agree with the reference, including on what it refuses.
+Other implementations can show they agree with the reference, including on what it refuses.
 The cost is keeping vectors frozen once a format version is released.
 
 ## Decision
 
-- Each format has a byte-level reference page in `docs/formats/`.
-- Its vectors live in `docs/formats/vectors/<format>/`, with one `manifest.json`: each entry names a file and an expected result, valid with its hashes, or refused with a stable reason code.
-- Each requirement saying a reader MUST refuse something has at least one refused vector.
-- The repository's own tests read the manifest and check every vector.
-- Released vectors are never edited; new ones may be added.
-- A fuzz regression that shows a refusal rule becomes a vector with an expected result.
+- Each format other tools read has a page, `docs/formats/<format>.md`, giving every byte; `<format>` includes its version, such as `vault-v2`.
+- Its vectors live in `docs/formats/vectors/<format>/` beside one `manifest.json`, whose schema Hedgewitch's vectors area sets out: each entry is valid with hashes, or refused with a reason code the page lists and never changes.
+- Where vectors exist, each requirement containing `MUST refuse` cites a refused vector on an indented `Vector: <format>/<name>` line below it, one per line, `<name>` being the entry's `name`.
+- Tests accept each valid vector with matching hashes, and refuse each refused one with its code.
+- A vector in a tagged release is never edited, renamed, or deleted.
+- An input fuzzing finds that a reader must refuse becomes a refused vector in its fix.
 
 ## Options considered
 
-- **A reference with vectors the tests read (chosen):** outside verifiers run the same samples.
-- **Worked examples in prose:** nothing an outside tool can run, and no refusals.
+- **A reference with vectors the tests read (chosen):** other implementations run the same samples.
+- **Worked examples in prose:** nothing a tool can run.
 - **Vectors kept only in the tests:** hidden from other implementations.
 
 ## Consequences
 
-- `tend` checks that each manifest entry's file exists, and that each MUST-refuse requirement in a formats area cites a refused vector.
-- A format change that alters a released vector needs a new format version.
+- `tend` checks each manifest and `Vector:` line, and that every `MUST refuse` requirement and refused entry is cited (vixygrey/hedgewitch#92, vixygrey/hedgewitch#112).
+- Changing a released vector means a new `<format>`.
 
 ## History
 
 - 2026-12-21: first recorded (#19).
+- 2026-12-22: a requirement cites its refused vectors on a `Vector:` line, because nothing said how to cite one, and the page, manifest, and test rules are made exact (#54); [the old text](https://github.com/vixygrey/muniment/blob/e0dd8cbf6254d4cd8d325c93f6fbcad2785103e1/docs/decisions/formats-and-vectors.md).

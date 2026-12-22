@@ -1,6 +1,5 @@
 ---
 status: accepted
-date: 2026-12-18
 area: dependencies
 scope: estate
 ---
@@ -29,6 +28,6 @@ Every repository pins its toolchains and packages exactly, and Dependabot keeps 
 
 ## History
 
-- 2026-12-13: Rust pins and Dependabot (Quickening [ADR-0006](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0006-rust-toolchain-pin.md), [quickening#3](https://github.com/vixygrey/quickening/issues/3)).
+- 2026-12-13: first recorded, from Quickening's [ADR-0006](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0006-rust-toolchain-pin.md), with Rust pins and Dependabot ([quickening#3](https://github.com/vixygrey/quickening/issues/3)).
 - 2026-12-13: the Node toolchain (Quickening [ADR-0010](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0010-typescript-toolchain.md), [quickening#11](https://github.com/vixygrey/quickening/issues/11)).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/toolchains.md).
