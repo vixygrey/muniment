@@ -11,7 +11,7 @@ It runs on the draft in an issue before approval, as Muniment's [cold-read](http
 ## 1. Gather the text, and nothing else
 
 - The draft: the issue's latest draft comment, or its "Proposed decision and requirement changes" field if it has none, through `gh issue view <number> --comments`.
-- Its format references, each `docs/decisions/<name>.md` on Muniment's `main`, or the drafted version where the draft changes that record; a draft holding several kinds gets every matching reference: [decision-records](https://github.com/vixygrey/muniment/blob/main/docs/decisions/decision-records.md) for a decision paragraph, [requirement-areas](https://github.com/vixygrey/muniment/blob/main/docs/decisions/requirement-areas.md) and [requirement-metadata](https://github.com/vixygrey/muniment/blob/main/docs/decisions/requirement-metadata.md) for requirements, and [threat-model](https://github.com/vixygrey/muniment/blob/main/docs/decisions/threat-model.md) for threats.
+- Its format references, each `docs/decisions/<name>.md` on Muniment's `main`, or the drafted version where the draft changes that record; a draft holding several kinds gets every matching reference: [decision-records](https://github.com/vixygrey/muniment/blob/main/docs/decisions/decision-records.md) for a decision paragraph, [specs](https://github.com/vixygrey/muniment/blob/main/docs/decisions/specs.md) and [requirement-metadata](https://github.com/vixygrey/muniment/blob/main/docs/decisions/requirement-metadata.md) for requirements, and [threat-model](https://github.com/vixygrey/muniment/blob/main/docs/decisions/threat-model.md) for threats.
 
 Don't add anything from the repository: no code, no design documents, no other records, and no knowledge of how the project works.
 
