@@ -26,9 +26,10 @@ The cost is upkeep as requirements change.
 
 ## Consequences
 
-- `tend` fails a citation of a requirement that doesn't exist or is retired, and a threat with neither citations nor Accepted.
+- Wherever `docs/threat-model.md` exists, audited or not, `tend` fails it when it breaks the format above, or cites a requirement that is in none of the repository's [requirement areas](requirement-areas.md) or is retired, as [requirement-ids](requirement-ids.md) sets out.
 - `walk` warns when `reviewed` is more than 12 months old, or an Accepted threat is past its review-by date.
 
 ## History
 
 - 2026-12-21: first recorded, with the risk register for auditors (#21).
+- 2026-12-25: `tend` fails a threat model that breaks the format as well as a broken citation, in every repository that keeps one, audited or not, because [audited-profile](audited-profile.md) no longer makes its checks warn outside the profile (#59); [the old text](https://github.com/vixygrey/muniment/blob/d3e1029577be932782059dd156e2c115df890bc5/docs/decisions/threat-model.md).
