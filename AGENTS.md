@@ -18,7 +18,7 @@ Update this section as soon as that stops being true.
 | :--- | :--- |
 | Anything | The index in [docs/decisions/](docs/decisions/) |
 | A design choice | The relevant record in [docs/decisions/](docs/decisions/) |
-| How decisions or requirements are recorded | [decision-records.md](docs/decisions/decision-records.md) and [requirement-areas.md](docs/decisions/requirement-areas.md) |
+| How decisions or requirements are recorded | [decision-records.md](docs/decisions/decision-records.md) and [specs.md](docs/decisions/specs.md) |
 | Any user-facing text, command output, or wording a model reads | The [Theme rules](#theme-rules) below and [.assets/BRAND.md](.assets/BRAND.md) |
 
 Add a row whenever a decision record governs a specific area of the code.
@@ -181,7 +181,7 @@ Say what the command will do and wait for a yes; approval for one command never 
 ## Checks
 
 ```sh
-hedgewitch tend       # decision records and requirement areas, with the Hedgewitch release CI pins
+hedgewitch tend       # decision records and specs, with the Hedgewitch release CI pins
 ```
 
 Run it before every pull request; the CI workflow in `.github/workflows/ci.yml` runs it on every pull request and every push to `main`.

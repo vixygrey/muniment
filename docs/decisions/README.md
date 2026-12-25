@@ -32,10 +32,10 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Record format](record-format.md) | process | estate | Accepted |
 | [Release evidence](release-evidence.md) | process | estate | Accepted |
 | [Releases](releases.md) | process | estate | Accepted |
-| [Requirement areas](requirement-areas.md) | process | estate | Accepted |
 | [Requirement IDs](requirement-ids.md) | process | estate | Accepted |
 | [Requirement metadata](requirement-metadata.md) | process | estate | Accepted |
 | [Secret scanning](secret-scanning.md) | process | estate | Accepted |
+| [Specs](specs.md) | process | estate | Accepted |
 | [Status](status.md) | process | estate | Accepted |
 | [Threat model](threat-model.md) | process | estate | Accepted |
 | [Toolchains and pins](toolchains.md) | dependencies | estate | Accepted |
