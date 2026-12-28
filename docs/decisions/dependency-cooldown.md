@@ -12,6 +12,7 @@ Every repository refuses a package version younger than 7 days, through Dependab
 
 - Every Dependabot configuration has a 7-day cooldown.
 - A version set by hand is at least 7 days old.
+- The maintainer merges a `rust-toolchain` pull request only once its Rust release is 7 days old.
 - Node projects set `minimumReleaseAge: 10080` in `pnpm-workspace.yaml`, so pnpm refuses younger versions and writes no exception.
 
 ## Options considered
@@ -25,8 +26,10 @@ Every repository refuses a package version younger than 7 days, through Dependab
 - Dependabot's security updates skip the cooldown, so pnpm refuses such a fix until the week passes, unless the minimum is lowered for that install.
 - New projects start on versions up to a week behind the newest.
 - Outside pnpm, only Dependabot and review enforce the wait.
+- Dependabot opened Rust 1.101.0's pull requests the day after its release, though GitHub documents cooldown for `rust-toolchain`.
 
 ## History
 
 - 2026-12-14: first recorded, from Quickening's [ADR-0019](https://github.com/vixygrey/quickening/blob/97f7f0d3c5fc98cc52d815c4bd036f107e98af78/docs/decisions/0019-minimum-release-age.md) ([quickening#69](https://github.com/vixygrey/quickening/issues/69)).
 - 2026-12-18: the one-sentence decision becomes a decision paragraph (#11); [the old text](https://github.com/vixygrey/muniment/blob/ca09fe4d560d4f55ee77cecb805fea17c9a23235/docs/decisions/dependency-cooldown.md).
+- 2026-12-28: `rust-toolchain` pull requests wait for review, because Dependabot opens them early (#64); [the old text](https://github.com/vixygrey/muniment/blob/3c71b869161969929045ab6e6d360d0b8f3a2f0c/docs/decisions/dependency-cooldown.md).
