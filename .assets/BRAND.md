@@ -33,7 +33,7 @@ Muniment's art lives in its `.assets/` and is still to be painted: `muniment-mas
 | 🦊 | the parlour | [vixentec-site](https://github.com/vixygrey/vixentec-site) | Full moon behind a blossoming branch |
 | 🌿 | the grounds | [Hedgewitch](https://github.com/vixygrey/hedgewitch) | Briar hedge under a crescent moon, shears resting on it, one pressed blossom |
 | 🖼️ | the gallery | [Gildframe](https://github.com/vixygrey/gildframe) | Ornate empty portrait frame in Bone line-work, a petal caught on its lower edge |
-| 📖 | the library | [Wyrdleaf](https://github.com/vixygrey/wyrdleaf) | Open book whose pages root into the ground, a Crimson thread linking two pages |
+| 📖 | the library | [Wyrdleaf](https://github.com/vixygrey/wyrdleaf) | Open book whose pages root into the ground, a Leaf thread linking two pages |
 | 🌱 | the nursery | [Quickening](https://github.com/vixygrey/quickening) | Seedling in a clay pot on a nursery windowsill under a crescent moon, one petal on the sill |
 | 📜 | the muniment room | [Muniment](https://github.com/vixygrey/muniment) | _To be decided_ |
 
@@ -49,20 +49,22 @@ A new repo joining the estate gets a room name, a glyph not used above, a motif 
 
 | Role | Name | Hex |
 | --- | --- | --- |
-| Sky, top | Nightshade | `#14060B` |
-| Sky, bottom | Wine | `#3D0716` |
-| Silhouettes and ground | Ink | `#0B0306` |
-| Accent: lit windows, rules, sigils, glows | Crimson | `#C2185B` |
-| Petals, blossoms and room titles | Blossom | `#F4B6C2` |
-| Names, moon | Bone | `#F6ECE4` |
-| Tagline text | Mist | `#D9C3C8` |
+| Sky, top | Shade | `#1F2423` |
+| Sky, bottom | Moss | `#41504A` |
+| Silhouettes and ground | Ink | `#161A19` |
+| Accent: lit windows, rules, sigils, glows | Leaf | `#A8E88F` |
+| Petals, blossoms and room titles | Blossom | `#FFC2EC` |
+| Names, moon | Bone | `#F8F8F2` |
+| Tagline text | Mist | `#D5ECDC` |
 
 The estate's colours live in one file: [`palettes/estate.kdl`](https://github.com/vixygrey/gildframe/blob/main/palettes/estate.kdl) in [Gildframe](https://github.com/vixygrey/gildframe), the gallery.
 It is the single source of the estate's colours, holding these seven art colours and the interface colours (themes for terminals, editors, desktops and pages) alike, per [ADR-0002](https://github.com/vixygrey/gildframe/blob/main/docs/decisions/0002-one-estate-palette.md).
 Change a colour there first; the table above is for reading and matches `estate.kdl`.
 
-The background is always a vertical gradient from Nightshade to Wine.
-Crimson is the only saturated color, so keep it to small accents: the manor's windows, the rule under the room title, the vixen's sigil and eye.
+The palette is Sakura Grove: the Dracula-Sakura palette the estate began with, on sage greens, with Leaf as its one highlight.
+
+The background is always a vertical gradient from Shade to Moss.
+Leaf is the only saturated color, so keep it to small accents: the manor's windows, the rule under the room title, the vixen's sigil and eye.
 The moon is Bone with a soft pale halo where it meets the sky.
 Blossom petals drift across every piece in small numbers: five or six, never a flurry.
 
@@ -74,7 +76,7 @@ Blossom petals drift across every piece in small numbers: five or six, never a f
 | Room title (such as `the estate`) | Same serif in italic, lowercase, wide letter-spacing, Blossom |
 | Tagline | Clean sans-serif, regular weight, sentence case, Mist |
 
-A thin Crimson rule sits between the room title and the tagline, running the full width of the tagline.
+A thin Leaf rule sits between the room title and the tagline, running the full width of the tagline.
 
 ## Layout
 
