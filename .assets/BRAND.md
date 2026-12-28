@@ -65,7 +65,10 @@ The palette is Sakura Grove: the Dracula-Sakura palette the estate began with, o
 
 The background is always a vertical gradient from Shade to Moss.
 Leaf is the only saturated color, so keep it to small accents: the manor's windows, the rule under the room title, the vixen's sigil and eye.
+Lit windows, flames and the keyhole glow softly in Leaf.
 The moon is Bone with a soft pale halo where it meets the sky.
+Two lines of distant hills in Ink rise behind the motif, the farther one fainter, fading into the sky.
+A low Mist haze drifts above the ground band, clear of the text, and a fine Bone grain lies over the art, under the text.
 Blossom petals drift across every piece in small numbers: five or six, never a flurry.
 
 ## Typography
@@ -117,7 +120,7 @@ Hexward and Malefica adopt stricter rules, set in Hexward ADR-0031 and Malefica 
 
 ## Don't
 
-- Add new colors, gradients or drop shadows.
+- Add new colors, gradients or drop shadows. The sky's gradient, the moon's halo, Leaf's glows, the hills' haze, the mist and the grain are the art's only soft edges.
 - Put emoji inside artwork text. Draw a petal instead.
 - Use real logos, characters or other people's artwork in estate pieces.
 - Stretch or crop the masthead to fit a 2:1 slot. Use the social preview instead.
