@@ -19,6 +19,7 @@ To add one, copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewi
 | [Decision records](decision-records.md) | process | estate | Accepted |
 | [Defect traceability](defect-traceability.md) | process | estate | Accepted |
 | [Dependency cooldown](dependency-cooldown.md) | process | estate | Accepted |
+| [Dependency updates](dependency-updates.md) | process | estate | Accepted |
 | [Design documents](design-documents.md) | process | estate | Accepted |
 | [Formats and test vectors](formats-and-vectors.md) | process | estate | Accepted |
 | [gh commands](gh-commands.md) | process | estate | Accepted |
