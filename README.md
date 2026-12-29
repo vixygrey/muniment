@@ -1,9 +1,8 @@
-<!-- Once the masthead is painted (see .assets/BRAND.md), replace this comment with it:
-![Muniment: the motif, described for someone who can't see it](.assets/muniment-masthead.png) -->
+![Muniment, the muniment room: a masthead Gildframe drew, with a charter in dark ink edged in pale line-work, ruled with faint lines, hanging partly unrolled from a rod on a slender stand that stands on dark ground in a deep sage-green night sky, a glowing green wax seal hanging from its foot on a pink ribbon and a petal caught on its rolled top, petals drifting, and the tagline: Set down once, kept for every room.](.assets/muniment-masthead.png)
 
 # 📜 Muniment
 
-<!-- The hook, a short gothic line, goes here once it is decided (see .assets/BRAND.md). -->
+**Set down once, kept for every room.**
 
 Muniment keeps the rules every repository on the estate shares: the estate-wide decision records, and the theme rules and master brand guide.
 

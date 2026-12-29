@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="title">
+<!-- Drawn by gildframe frame with the `muniment` motif, the `estate` palette and seed 1031443243808765302. -->
+<title id="title">Muniment, the muniment room</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2423"/><stop offset="1" stop-color="#41504A"/></linearGradient>
+<radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F8F8F2"/><stop offset=".7" stop-color="#F8F8F2"/><stop offset="1" stop-color="#F8F8F2" stop-opacity="0"/></radialGradient>
+<path id="petal" d="M0 -10 C7 -10 10 -3 0 10 C-10 -3 -7 -10 0 -10 Z" fill="#FFC2EC"/>
+<filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="mist" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.0026666666666666666 0.02" numOctaves="3" seed="8060"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 -0.75" result="wisps"/><feFlood flood-color="#D5ECDC"/><feComposite in2="wisps" operator="in"/></filter>
+<filter id="grain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3412"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.25" result="specks"/><feFlood flood-color="#F8F8F2"/><feComposite in2="specks" operator="in"/></filter>
+<linearGradient id="mist-down" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F8F2" stop-opacity="0"/><stop offset="1" stop-color="#F8F8F2"/></linearGradient>
+<linearGradient id="mist-across" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F8F8F2" stop-opacity="0"/><stop offset=".3" stop-color="#F8F8F2"/></linearGradient>
+<mask id="mist-fade"><rect x="625.6" y="455" width="654.4" height="135" fill="url(#mist-down)"/></mask>
+<mask id="mist-edge"><rect x="625.6" y="455" width="654.4" height="135" fill="url(#mist-across)"/></mask>
+</defs>
+<rect width="1280" height="640" fill="url(#sky)"/>
+<path d="M0 590 L0 506.3 L36 511.8 L72 522.1 L108 511.1 L144 517.2 L180 510.9 L216 509.4 L252 504.3 L288 491.6 L324 466.9 L360 467.5 L396 479.1 L432 497.6 L468 511.2 L504 508.4 L540 514.6 L576 512 L612 526.3 L648 528.2 L684 501.4 L720 483.8 L756 472.4 L792 480.2 L828 490.3 L864 498.7 L900 491.7 L936 497.8 L972 516.9 L1008 525.6 L1044 525 L1080 510.9 L1116 507.7 L1152 487 L1188 488.5 L1224 487.5 L1260 482.9 L1280 485.2 L1280 590 Z" fill="#161A19" opacity=".28"/>
+<path d="M0 590 L0 543 L24 545.2 L48 539.4 L72 542.4 L96 550 L120 562.4 L144 565.5 L168 568.1 L192 556 L216 556.5 L240 563 L264 557.1 L288 557.7 L312 550.5 L336 544.8 L360 532.8 L384 539.3 L408 540.6 L432 548.1 L456 557.8 L480 550.6 L504 551.7 L528 558 L552 565 L576 569.6 L600 566.7 L624 556.6 L648 549.6 L672 542.3 L696 538.8 L720 547 L744 549.5 L768 551.4 L792 546.7 L816 543.5 L840 557.5 L864 559.5 L888 571.1 L912 570.7 L936 559.7 L960 556.1 L984 553.7 L1008 551.3 L1032 548.1 L1056 542 L1080 546 L1104 542.6 L1128 536.8 L1152 545.5 L1176 563 L1200 568.8 L1224 568.4 L1248 566 L1272 554.1 L1280 562.4 L1280 590 Z" fill="#161A19" opacity=".55"/>
+<rect y="590" width="1280" height="50" fill="#161A19"/>
+<g id="motif-muniment" transform="translate(1010 590) scale(1.5238)">
+<path d="M-74 0 V-196 M74 0 V-196 M-86 0 L-74 -10 L-62 0 M62 0 L74 -10 L86 0" fill="none" stroke="#F8F8F2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-84 -196 H84" stroke="#F8F8F2" stroke-width="3" stroke-linecap="round"/>
+<g fill="#F8F8F2"><circle cx="-87" cy="-196" r="3.6"/><circle cx="87" cy="-196" r="3.6"/></g>
+<path d="M-48 -190 H48 V-66 C36 -58 20 -62 4 -66 C-14 -70 -32 -66 -48 -58 Z" fill="#161A19" stroke="#F8F8F2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="-56" y="-204" width="112" height="15" rx="7.5" fill="#161A19" stroke="#F8F8F2" stroke-width="1.8"/>
+<g fill="none" stroke="#F8F8F2" stroke-width="1.2"><circle cx="-48.5" cy="-196.5" r="3.5"/><circle cx="48.5" cy="-196.5" r="3.5"/></g>
+<path d="M-36 -176 H36 M-36 -165 H36 M-36 -154 H36 M-36 -143 H36 M-36 -132 H36 M-36 -121 H36 M-36 -110 H36 M-36 -99 H36 M-36 -88 H6" fill="none" stroke="#F8F8F2" stroke-width=".9" opacity=".55"/>
+<path d="M-3 -66 C-8 -54 -10 -46 -7 -36 M3 -66 C8 -54 10 -46 7 -36 M-5 -19 L-12 -4 M5 -19 L12 -4" fill="none" stroke="#FFC2EC" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="0" cy="-27" r="11" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<circle cx="0" cy="-27" r="11" fill="#A8E88F"/>
+<circle cx="0" cy="-27" r="6.5" fill="none" stroke="#161A19" stroke-width="1.2" opacity=".5"/>
+<use href="#petal" transform="translate(36 -206) rotate(-24) scale(.75)"/>
+</g>
+<g mask="url(#mist-edge)"><rect x="625.6" y="455" width="654.4" height="135" filter="url(#mist)" mask="url(#mist-fade)" opacity=".35"/></g>
+<use href="#petal" transform="translate(786.4 522) rotate(316.5) scale(2.1)" opacity="0.9"/>
+<use href="#petal" transform="translate(678.9 118.8) rotate(272.3) scale(2.2)" opacity="0.9"/>
+<use href="#petal" transform="translate(654.1 338.4) rotate(310) scale(2.3)" opacity="0.9"/>
+<use href="#petal" transform="translate(770.4 312.2) rotate(187.8) scale(2.5)" opacity="0.8"/>
+<use href="#petal" transform="translate(629.4 400.7) rotate(353.6) scale(2.2)" opacity="0.9"/>
+<rect width="1280" height="640" filter="url(#grain)" opacity=".08"/>
+<text x="90" y="300" font-family="Liberation Serif, serif" font-size="112" letter-spacing="3" fill="#F8F8F2">Muniment</text>
+<text x="96" y="362" font-family="Liberation Serif, serif" font-size="34" font-style="italic" letter-spacing="4" fill="#FFC2EC">the muniment room</text>
+<line x1="96" y1="395" x2="513.7" y2="395" stroke="#A8E88F" stroke-width="3"/>
+<text x="96" y="445" font-family="Liberation Sans, sans-serif" font-size="26" fill="#D5ECDC">Set down once, kept for every room.</text>
+</svg>
