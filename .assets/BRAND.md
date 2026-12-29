@@ -41,8 +41,6 @@ Each room's guide lives in `.assets/BRAND.md`, except Hexward's and Malefica's, 
 The front gate's guide, in vixygrey/vixygrey, covers the profile's identity, avatar, and artwork.
 The parlour's glyph is 🦊, the fox, for the vixen in VixenTec's name; the sakura 🌸 stays VixenTec's mark in its artwork and favicon, and keeps marking the profile as a whole.
 The parlour is where the estate receives its guests and does its business, so its site keeps the theme to colour, type and art.
-Wyrdleaf is a seedling: its room and glyph are set, and its art is still to be painted.
-
 A new repo joining the estate gets a room name, a glyph not used above, a motif of its own, and the same masthead and social preview layouts.
 
 ## Palette
