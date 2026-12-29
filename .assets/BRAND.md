@@ -37,7 +37,7 @@ Gildframe draws Muniment's art with `gildframe frame --motif muniment`, into its
 | 🌱 | the nursery | [Quickening](https://github.com/vixygrey/quickening) | Seedling in a clay pot on a nursery windowsill under a crescent moon, one petal on the sill |
 | 📜 | the muniment room | [Muniment](https://github.com/vixygrey/muniment) | Charter hanging from a rod, a Leaf wax seal at its foot |
 
-Each room's guide lives in `.assets/BRAND.md`, except Hexward's and Malefica's, which live in `docs/assets/BRAND.md` because their decision records link there.
+Each room's guide lives in `.assets/BRAND.md`.
 The front gate's guide, in vixygrey/vixygrey, covers the profile's identity, avatar, and artwork.
 The parlour's glyph is 🦊, the fox, for the vixen in VixenTec's name; the sakura 🌸 stays VixenTec's mark in its artwork and favicon, and keeps marking the profile as a whole.
 The parlour is where the estate receives its guests and does its business, so its site keeps the theme to colour, type and art.
