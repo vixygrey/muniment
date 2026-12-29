@@ -12,13 +12,13 @@ It lives in Muniment, the muniment room, where the estate keeps the rules every 
 | **Name** | Muniment |
 | **Room** | _the muniment room_ |
 | **Glyph** | 📜 |
-| **Hook** | _to be decided_ |
+| **Hook** | Set down once, kept for every room. |
 
-**Motif.** _To be decided: one motif of Muniment's own, never borrowed from another room._
+**Motif.** A charter in Ink edged with Bone, ruled with faint lines, hanging partly unrolled from a Bone rod on a slender stand that stands on the ground. A Leaf wax seal hangs from its foot on a ribbon, and one petal is caught on its rolled top.
 
 **Why.** A muniment room is where a manor house keeps its deeds and charters, and Muniment keeps the estate's shared decisions and this guide. The scroll 📜 is a deed.
 
-Muniment's art lives in its `.assets/` and is still to be painted: `muniment-masthead.png` (2400×600, 4:1, at 2× density) for the top of the README, and `muniment-social-preview.png` (1280×640, 2:1) for the repository's social preview.
+Gildframe draws Muniment's art with `gildframe frame --motif muniment`, into its `.assets/`: `muniment-masthead.png` (2400×600, 4:1, at 2× density) for the top of the README, and `muniment-social-preview.png` (1280×640, 2:1) for the repository's social preview, each beside its SVG source.
 
 ## The rooms
 
@@ -35,13 +35,13 @@ Muniment's art lives in its `.assets/` and is still to be painted: `muniment-mas
 | 🖼️ | the gallery | [Gildframe](https://github.com/vixygrey/gildframe) | Ornate empty portrait frame in Bone line-work, a petal caught on its lower edge |
 | 📖 | the library | [Wyrdleaf](https://github.com/vixygrey/wyrdleaf) | Open book whose pages root into the ground, a Leaf thread linking two pages |
 | 🌱 | the nursery | [Quickening](https://github.com/vixygrey/quickening) | Seedling in a clay pot on a nursery windowsill under a crescent moon, one petal on the sill |
-| 📜 | the muniment room | [Muniment](https://github.com/vixygrey/muniment) | _To be decided_ |
+| 📜 | the muniment room | [Muniment](https://github.com/vixygrey/muniment) | Charter hanging from a rod, a Leaf wax seal at its foot |
 
 Each room's guide lives in `.assets/BRAND.md`, except Hexward's and Malefica's, which live in `docs/assets/BRAND.md` because their decision records link there.
 The front gate's guide, in vixygrey/vixygrey, covers the profile's identity, avatar, and artwork.
 The parlour's glyph is 🦊, the fox, for the vixen in VixenTec's name; the sakura 🌸 stays VixenTec's mark in its artwork and favicon, and keeps marking the profile as a whole.
 The parlour is where the estate receives its guests and does its business, so its site keeps the theme to colour, type and art.
-Hedgewitch, Gildframe, Wyrdleaf and Muniment are seedlings: their rooms and glyphs are set, and their art is still to be painted.
+Wyrdleaf is a seedling: its room and glyph are set, and its art is still to be painted.
 
 A new repo joining the estate gets a room name, a glyph not used above, a motif of its own, and the same masthead and social preview layouts.
 
