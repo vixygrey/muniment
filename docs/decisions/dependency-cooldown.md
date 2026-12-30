@@ -2,18 +2,20 @@
 status: accepted
 area: process
 scope: estate
+long: the rule names each tool's mechanism, and the exemption for the estate's own releases in each
 ---
 
 # Dependency cooldown
 
-Every repository refuses a package version younger than 7 days, through Dependabot's cooldown and pnpm's own setting, rather than a script comparing publish dates. A release has a week to be found broken or malicious before it arrives. The cost is that a fix published within the week needs a deliberate exception.
+Every repository refuses a package version from outside the estate younger than 7 days, through Dependabot's cooldown, pnpm's own setting, and review, rather than a script comparing publish dates. Such a release has a week to be found broken or malicious before it arrives. The cost is that a fix published within the week needs a deliberate exception.
 
 ## Decision
 
-- Every Dependabot configuration has a 7-day cooldown.
-- A version set by hand is at least 7 days old.
+- Every `updates` entry in `.github/dependabot.yml` sets `cooldown.default-days: 7`.
+- A version set by hand is at least 7 days old, unless it is an estate release.
 - The maintainer merges a `rust-toolchain` pull request only once its Rust release is 7 days old.
 - Node projects set `minimumReleaseAge: 10080` in `pnpm-workspace.yaml`, so pnpm refuses younger versions and writes no exception.
+- An estate release, a package published from a repository the estate's records govern, skips the wait: each `updates` entry whose ecosystem holds estate packages lists their names under `cooldown.exclude`, and pnpm projects list them under `minimumReleaseAgeExclude`.
 
 ## Options considered
 
@@ -27,6 +29,7 @@ Every repository refuses a package version younger than 7 days, through Dependab
 - New projects start on versions up to a week behind the newest.
 - Outside pnpm, only Dependabot and review enforce the wait.
 - Dependabot opened Rust 1.101.0's pull requests the day after its release, though GitHub documents cooldown for `rust-toolchain`.
+- A fault in an estate release can reach the repositories that adopt it as soon as it's published.
 
 ## History
 
@@ -35,3 +38,4 @@ Every repository refuses a package version younger than 7 days, through Dependab
 - 2026-12-28: `rust-toolchain` pull requests wait for review, because Dependabot opens them early (#64); [the old text](https://github.com/vixygrey/muniment/blob/3c71b869161969929045ab6e6d360d0b8f3a2f0c/docs/decisions/dependency-cooldown.md).
 - 2026-12-30: `tend` refuses a Rust release younger than 7 days, because review alone lets one through (#78); [the old text](https://github.com/vixygrey/muniment/blob/dd984024f713975a28ea2f0cf6e8a9a619607230/docs/decisions/dependency-cooldown.md).
 - 2026-12-30: the toolchain's wait returns to review, because a `tend` check costs more than the toolchain's cooldown protects (#80); [the old text](https://github.com/vixygrey/muniment/blob/ec0f9e24f635c5059c411c96033ea33f72de6729/docs/decisions/dependency-cooldown.md).
+- 2026-12-30: the estate's own releases skip the wait, because nobody outside the estate would find a fault in them first (#82); [the old text](https://github.com/vixygrey/muniment/blob/873903870d5111024bab367a5e1c1f1ed9f1e191/docs/decisions/dependency-cooldown.md).
