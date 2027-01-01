@@ -43,6 +43,6 @@ jobs:
       # Decision records and specs, checked against Muniment's formats by a
       # pinned Hedgewitch release (ci.md). The base is checked on pull requests.
       - name: Check decision records and specs with hedgewitch tend
-        uses: vixygrey/hedgewitch@3fca289103616043abb3a4e5683daa3d19090a1b # v0.6.1
+        uses: vixygrey/hedgewitch@5b888afcbe0f1c3bb95c3e1e6694dadda3ff2c14 # v0.7.0
         with:
           base: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
