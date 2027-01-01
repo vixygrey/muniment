@@ -28,7 +28,7 @@ The cost is two shapes of repository to maintain.
 ## Consequences
 
 - A repository leaves the profile by deleting `audited.md`, in a pull request whose issue says why, approved like any record.
-- Malefica, Hexward, Briarcrypt, and Wychhollow adopt it through their own issues.
+- Malefica, Hexward, and Briarcrypt adopt it through their own issues.
 
 ## History
 
@@ -36,3 +36,4 @@ The cost is two shapes of repository to maintain.
 - 2026-12-22: `audited.md` names the day evidence starts in `adopted`, because records no longer carry `date`, and leaving the profile deletes it, because an accepted record stays `accepted` (#53); [the old text](https://github.com/vixygrey/muniment/blob/e0dd8cbf6254d4cd8d325c93f6fbcad2785103e1/docs/decisions/audited-profile.md).
 - 2026-12-25: the profile requires a threat model, whose `tend` checks fail with or without it, because a broken citation in a threat model shouldn't pass anywhere (#59); [the old text](https://github.com/vixygrey/muniment/blob/d3e1029577be932782059dd156e2c115df890bc5/docs/decisions/audited-profile.md).
 - 2026-12-25: `sources` are the default for specs rather than areas, because [specs](specs.md) renames requirement areas (#27); [the old text](https://github.com/vixygrey/muniment/blob/a7947a4e09eb810c44476471fd4f1d6d1fdd019b/docs/decisions/audited-profile.md).
+- 2027-01-01: Wychhollow stays out of the profile, because it has no buyers or other users to audit it (#87); [the old text](https://github.com/vixygrey/muniment/blob/f5b7e6b1dc310f45e7adc3b20d72b341324f7472/docs/decisions/audited-profile.md).
